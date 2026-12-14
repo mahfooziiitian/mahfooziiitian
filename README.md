@@ -1,63 +1,36 @@
-# Hi, I'm Mohammad Mahfooz Alam 👋
+# Mohammad Mahfooz Alam
 
-### Data Engineer & Analyst Architect | Databricks · PySpark · AWS · AI
+**Data Architecture & Engineering · Databricks · PySpark · AWS**
 
-I work at the intersection of **data architecture, distributed processing, and analytics**, with 15+ years of software engineering experience. My focus is building reliable data pipelines, making complex data useful, and helping teams turn architectural decisions into maintainable implementations.
+I build data pipelines and analytics platforms. Across 15+ years in software engineering, I've worked on how teams process data, check its quality and turn it into operational reports. I also review designs, build proofs of concept and mentor engineers.
 
-Based in **Chennai, India** · **IIIT Allahabad graduate**
+Chennai, India · IIIT Allahabad graduate · [LinkedIn](https://www.linkedin.com/in/mahfoozalam/) · [Email](mailto:mahfooz.iiitian@gmail.com)
 
-[LinkedIn](https://www.linkedin.com/in/mahfoozalam/) · [GitHub](https://github.com/mahfooziiitian) · [Email](mailto:mahfooz.iiitian@gmail.com)
+## Featured work
 
-## What I work on
+### [Which Spark join works best for endpoint cost reporting?](https://github.com/mahfooziiitian/mahfooziiitian/tree/main/spark-lab)
 
-- **Data engineering:** ETL/ELT pipelines, SQL transformations, incremental processing, and data quality.
-- **Lakehouse & analytics:** Databricks, Apache Spark, PySpark, dashboards, and operational reporting.
-- **Architecture:** Batch and streaming patterns, distributed systems, and cloud data platforms.
-- **Engineering leadership:** Technical POCs, architecture discussions, code reviews, and mentoring engineers.
+A local PySpark benchmark joins **2 million synthetic usage events** to 1,000 endpoint owners. Both plans produced the same totals for all ten teams. Median times were 196 ms for broadcast and 204 ms for sort-merge. The runs overlapped enough that I'd test on representative cluster data before forcing either plan.
 
-## Technical toolkit
+The accompanying [Databricks SQL example](https://github.com/mahfooziiitian/mahfooziiitian/blob/main/spark-lab/lakehouse.sql) tackles a separate question. How do you correct an event and replay the batch without billing twice?
 
-| Area | Technologies & focus |
+### [From raw data to PostgreSQL](https://github.com/mahfooziiitian/data-processing)
+
+Follow a Python and pandas ETL pipeline through extraction, cleaning, aggregation and loading. The repository also includes Lambda, Kappa and data mesh demonstrations.
+
+**More learning resources** · [Kafka Connect file ingestion with Kafka 3.0 and ZooKeeper](https://github.com/mahfooziiitian/kafka-connect-file) · [Hive architecture and SQL tutorials](https://github.com/mahfooziiitian/hive-tutorial)
+
+## Engineering focus
+
+| Area | Tools and practices |
 | --- | --- |
-| Languages | Python, SQL, Scala, Java |
-| Data platforms | Databricks, Apache Spark, PySpark, Apache Hive |
-| Data processing | ETL/ELT, batch processing, incremental pipelines, streaming concepts |
-| Cloud & runtime | AWS, Docker, Kubernetes |
-| Analytics | Databricks dashboards, Databricks Genie, operational and cost analysis |
-| AI development | GitHub Copilot, OpenAI Codex, AI agents, Model Context Protocol (MCP) |
-| Engineering practices | Git, code review, testing, documentation, technical POCs |
+| Data platforms | Databricks, Apache Spark, AWS, Hive |
+| Pipeline reliability | Incremental loads, data quality checks, testing and replay |
+| Development | Python, SQL, Scala, Java, Docker, Kubernetes |
+| Analytics | Databricks dashboards, Genie, operational reporting and cost analysis |
 
-## AI & intelligent analytics
+## What I'm exploring
 
-My current interests and hands-on exploration include:
+I'm interested in how teams attribute AI costs to models, endpoints and users, and how they verify answers from conversational analytics tools. I'm also exploring MCP integrations and using Copilot and Codex with code review and tests.
 
-- **Databricks agents and AI agents:** Connecting data and tools to support practical analytical workflows.
-- **Databricks Genie and dashboards:** Making business data easier to explore through conversational analytics and clear reporting.
-- **GitHub Copilot and Codex:** Supporting development, refactoring, documentation, and test creation with engineering review.
-- **MCP:** Exploring how agents connect to external tools and contextual information.
-- **AI/LLM observability:** Investigating usage attribution and model, endpoint, and user-level cost analysis.
-
-## Explore my public work
-
-These repositories include learning material, demonstrations, and experiments.
-
-| Repository | What you'll find |
-| --- | --- |
-| [Data Processing](https://github.com/mahfooziiitian/data-processing) | Python, pandas, and PostgreSQL ETL, plus Lambda, Kappa, and Data Mesh demonstrations with documentation and tests. |
-| [Kafka Connect File Demo](https://github.com/mahfooziiitian/kafka-connect-file) | A step-by-step standalone file-source connector walkthrough using Kafka 3.0 and ZooKeeper. |
-| [Hive Tutorial](https://github.com/mahfooziiitian/hive-tutorial) | Learning notes and examples covering Hive architecture, data models, queries, functions, and transactions. |
-
-[Browse my repositories →](https://github.com/mahfooziiitian?tab=repositories)
-
-## Currently deepening
-
-- Spark execution, performance tuning, and reliable incremental processing.
-- Streaming correctness: event time, state, replay, and failure recovery.
-- Advanced Python architecture, internals, and data structures.
-- AI-assisted engineering and data platform observability.
-
-## Let's connect
-
-I'm interested in exchanging ideas and collaborating on **data platforms, Spark/Python engineering, streaming architectures, and AI-enabled analytics**.
-
-Reach me on [LinkedIn](https://www.linkedin.com/in/mahfoozalam/) or at [mahfooz.iiitian@gmail.com](mailto:mahfooz.iiitian@gmail.com).
+[Browse my repositories](https://github.com/mahfooziiitian?tab=repositories) or [get in touch](https://www.linkedin.com/in/mahfoozalam/) to compare approaches to Spark performance, streaming recovery or AI cost reporting.
