@@ -6,6 +6,13 @@ I design data pipelines and analytics platforms with Databricks, PySpark and SQL
 
 Chennai, India · IIIT Allahabad graduate · [LinkedIn](https://www.linkedin.com/in/mahfoozalam/) · [Email](mailto:mahfooz.iiitian@gmail.com)
 
+## Résumés
+
+| Role | PDF | Word |
+| --- | --- | --- |
+| Principal Data Engineer | [View PDF](resumes/enhanced/Mohammad_Mahfooz_Alam_Principal_Data_Engineer.pdf) | [Download DOCX](resumes/enhanced/Mohammad_Mahfooz_Alam_Principal_Data_Engineer.docx?raw=true) |
+| Data Architect | [View PDF](resumes/enhanced/Mohammad_Mahfooz_Alam_Data_Architect.pdf) | [Download DOCX](resumes/enhanced/Mohammad_Mahfooz_Alam_Data_Architect.docx?raw=true) |
+
 ## Databricks focus
 
 I work on incremental processing, data quality and operational reporting. With Databricks dashboards and Genie, I'm exploring how teams can trace a cost spike from a summary report back to the usage records behind it.
